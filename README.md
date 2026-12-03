@@ -48,16 +48,18 @@ Activate the local virtual environment (already created in `.venv` if set up):
 - **Command Prompt (`cmd.exe`):**
   ```bat
   .\.venv\Scripts\activate.bat
+  python app.py --port 8000
   ```
 - **PowerShell:**
   ```powershell
   .\.venv\Scripts\Activate.ps1
+  python app.py --port 8000
   ```
 - **Or run directly without activating:**
   ```bat
   .\.venv\Scripts\python.exe app.py --port 8000
   ```
-
+Web demo: Open **http://127.0.0.1:8000** after starting app.py
 Or create `.venv` from scratch:
 
 ```powershell
